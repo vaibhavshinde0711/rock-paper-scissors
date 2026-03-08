@@ -1,0 +1,33 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f0f0f;
+    color: #e1e1e1;
+    font-family: monospace;
+}
+
+.heading,
+.result {
+    text-align: center;
+    padding: 10px 0;
+}
+.options {
+    display: flex;
+    justify-content: center;
+    padding: 100px 0;
+    gap: 40px;
+}
+
+
+
+button {
+    font-size: 156px;
+    background-color: transparent;
+    border: 1px solid wheat;
+    border-radius: 10px;
+    cursor: pointer;
+}
